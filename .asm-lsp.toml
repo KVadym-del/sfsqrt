@@ -1,0 +1,11 @@
+[[project]]
+path = ""
+version = "0.10.1"
+assembler = "fasm"
+instruction_set = "x86-64"
+
+[project.opts]
+compiler = ""
+compile_flags_txt = []
+diagnostics = true
+default_diagnostics = false
